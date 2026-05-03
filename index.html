@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TBB Cosmetic — קליניקה לטיפולי פנים וגוף מתקדמים בביצרון. לייזר לומנריום, RF מיקרונידלינג, פלאזמה ועוד." />
+  <title>TBB Cosmetic | קליניקת יופי ולייזר</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Snipcart CSS -->
+  <link rel="stylesheet" href="https://cdn.snipcart.com/themes/v3.3.2/default/snipcart.css" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Favicon placeholder -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar transparent" id="navbar">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <span class="navbar__logo-main">TBB Cosmetic</span>
+        <span class="navbar__logo-sub">Beauty &amp; Laser Clinic</span>
+      </a>
+
+      <ul class="navbar__links">
+        <li><a href="index.html" class="active">בית</a></li>
+        <li><a href="services.html">שירותים</a></li>
+        <li><a href="gallery.html">גלריה</a></li>
+        <li><a href="shop.html">חנות</a></li>
+        <li><a href="blog.html">בלוג</a></li>
+        <li><a href="about.html">עליי</a></li>
+        <li><a href="contact.html">צור קשר</a></li>
+      </ul>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <a href="shop.html" class="navbar__cart" title="סל קניות" style="display:none;">
+          🛒
+          <span class="cart-count" style="display:none;">0</span>
+        </a>
+        <a href="contact.html#booking" class="btn btn-gold btn-sm navbar__cta">הזמיני תור</a>
+        <button class="navbar__hamburger" aria-label="תפריט">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="navbar__mobile">
+    <a href="index.html">🏠 בית</a>
+    <a href="services.html">✨ שירותים</a>
+    <a href="gallery.html">🖼️ גלריה</a>
+    <a href="shop.html">🛍️ חנות</a>
+    <a href="blog.html">📝 בלוג</a>
+    <a href="about.html">💛 עליי</a>
+    <a href="contact.html">📞 צור קשר</a>
+    <a href="contact.html#booking" class="btn btn-gold">הזמיני תור עכשיו</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__img-wrap">
+      <div class="img-placeholder" style="width:100%;height:100%;font-size:1.2rem;color:rgba(255,255,255,.3);">
+        תמונת רקע — אישה אלגנטית / ספא יוקרתי
+      </div>
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <span class="hero__tag">קליניקה לטיפולי פנים וגוף מתקדמים</span>
+      <h1>גלי את היופי<br />הטבעי שלך</h1>
+      <p class="hero__sub">
+        טיפולים מתקדמים, תוצאות מוכחות, אווירה ביתית —<br />
+        בלב מושב ביצרון
+      </p>
+      <div class="hero__buttons">
+        <a href="contact.html#booking" class="btn btn-gold btn-lg">הזמיני תור עכשיו</a>
+        <a href="services.html" class="btn btn-outline btn-lg">לשירותים שלנו</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>גלולי</span>
+      <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== INTRO STRIP ===== -->
+  <section class="intro-strip">
+    <div class="container">
+      <div class="intro-strip__inner">
+        <div class="intro-strip__item">
+          <span class="icon">✨</span>
+          <span>טיפולים מתקדמים</span>
+        </div>
+        <div class="intro-strip__sep"></div>
+        <div class="intro-strip__item">
+          <span class="icon">💛</span>
+          <span>אווירה ביתית ואישית</span>
+        </div>
+        <div class="intro-strip__sep"></div>
+        <div class="intro-strip__item">
+          <span class="icon">✅</span>
+          <span>תוצאות מוכחות</span>
+        </div>
+        <div class="intro-strip__sep"></div>
+        <div class="intro-strip__item">
+          <span class="icon">🏆</span>
+          <span>ניסיון מ-2017</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES PREVIEW ===== -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__eyebrow">הטיפולים שלנו</span>
+        <h2>מה נציע לך?</h2>
+        <p>מגוון רחב של טיפולים מתקדמים המותאמים אישית לכל לקוחה</p>
+        <div class="section-header__line"></div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Card 1 -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card__img img-placeholder" style="aspect-ratio:4/3;">
+            טיפולי פנים
+          </div>
+          <div class="service-card__body">
+            <span class="service-card__icon">🌿</span>
+            <h3 class="service-card__title">טיפולי פנים פרה-רפואיים</h3>
+            <p class="service-card__desc">RF מיקרונידלינג, פלאזמה, פוטותרפיה וטיפולים מתקדמים לעור זוהר</p>
+            <a href="services.html#facial" class="service-card__link">קראי עוד ←</a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card__img img-placeholder" style="aspect-ratio:4/3;">
+            הסרת שיער
+          </div>
+          <div class="service-card__body">
+            <span class="service-card__icon">✨</span>
+            <h3 class="service-card__title">הסרת שיער בלייזר</h3>
+            <p class="service-card__desc">לייזר לומנריום — הטכנולוגיה המתקדמת ביותר להסרת שיער ללא כאבים</p>
+            <a href="services.html#laser" class="service-card__link">קראי עוד ←</a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-card__img img-placeholder" style="aspect-ratio:4/3;">
+            אנטי אייג'ינג
+          </div>
+          <div class="service-card__body">
+            <span class="service-card__icon">🌟</span>
+            <h3 class="service-card__title">אנטי אייג'ינג</h3>
+            <p class="service-card__desc">טיפולים מתקדמים לעור צעיר ומהודר, פחות קמטים, יותר זוהר</p>
+            <a href="services.html#anti-aging" class="service-card__link">קראי עוד ←</a>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card__img img-placeholder" style="aspect-ratio:4/3;">
+            שיזוף
+          </div>
+          <div class="service-card__body">
+            <span class="service-card__icon">☀️</span>
+            <h3 class="service-card__title">שיזוף מקצועי</h3>
+            <p class="service-card__desc">מכונת שיזוף מתקדמת עם 58 נורות לשיזוף אחיד ובריא</p>
+            <a href="services.html#tan" class="service-card__link">קראי עוד ←</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card__img img-placeholder" style="aspect-ratio:4/3;">
+            טיפולי גוף
+          </div>
+          <div class="service-card__body">
+            <span class="service-card__icon">💆</span>
+            <h3 class="service-card__title">טיפולי גוף</h3>
+            <p class="service-card__desc">טיפול בסימני מתיחה, פוסט אקנה ושיקום עור הגוף</p>
+            <a href="services.html#body" class="service-card__link">קראי עוד ←</a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-card reveal reveal-delay-3">
+          <div class="service-card__img img-placeholder" style="aspect-ratio:4/3;">
+            הסרת קעקועים
+          </div>
+          <div class="service-card__body">
+            <span class="service-card__icon">🎨</span>
+            <h3 class="service-card__title">הסרת קעקועים</h3>
+            <p class="service-card__desc">לייזר מתקדם להסרת קעקועים ואיפור קבוע עם תוצאה מיידית</p>
+            <a href="services.html#tattoo" class="service-card__link">קראי עוד ←</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:44px;" class="reveal">
+        <a href="services.html" class="btn btn-outline-gold btn-lg">לכל השירותים</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEFORE/AFTER TEASER ===== -->
+  <section class="section-pad bg-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__eyebrow">תוצאות אמיתיות</span>
+        <h2>התוצאות מדברות בעד עצמן</h2>
+        <p>צילומים אמיתיים של לקוחות לפני ואחרי הטיפול</p>
+        <div class="section-header__line"></div>
+      </div>
+
+      <div class="before-after-grid">
+        <div class="ba-pair reveal reveal-delay-1">
+          <div class="ba-pair__images">
+            <div class="img-placeholder" style="aspect-ratio:3/4;">לפני</div>
+            <div class="img-placeholder" style="aspect-ratio:3/4;background:linear-gradient(135deg,#c8baa8,#b0a090);">אחרי</div>
+          </div>
+          <div class="ba-pair__labels">
+            <div class="ba-label ba-label--before">לפני</div>
+            <div class="ba-label ba-label--after">אחרי</div>
+          </div>
+        </div>
+
+        <div class="ba-pair reveal reveal-delay-2">
+          <div class="ba-pair__images">
+            <div class="img-placeholder" style="aspect-ratio:3/4;">לפני</div>
+            <div class="img-placeholder" style="aspect-ratio:3/4;background:linear-gradient(135deg,#c8baa8,#b0a090);">אחרי</div>
+          </div>
+          <div class="ba-pair__labels">
+            <div class="ba-label ba-label--before">לפני</div>
+            <div class="ba-label ba-label--after">אחרי</div>
+          </div>
+        </div>
+
+        <div class="ba-pair reveal reveal-delay-3">
+          <div class="ba-pair__images">
+            <div class="img-placeholder" style="aspect-ratio:3/4;">לפני</div>
+            <div class="img-placeholder" style="aspect-ratio:3/4;background:linear-gradient(135deg,#c8baa8,#b0a090);">אחרי</div>
+          </div>
+          <div class="ba-pair__labels">
+            <div class="ba-label ba-label--before">לפני</div>
+            <div class="ba-label ba-label--after">אחרי</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:44px;" class="reveal">
+        <a href="gallery.html" class="btn btn-dark btn-lg">לגלריה המלאה ←</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section-pad bg-white">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-header__eyebrow">חוות דעת</span>
+        <h2>לקוחות ממליצות ❤️</h2>
+        <p>מה אומרות הלקוחות שלנו</p>
+        <div class="section-header__line"></div>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            "טל פשוט מדהימה! עשיתי אצלה טיפול RF מיקרונידלינג ותוצאות בלתי מאמינות.
+            העור שלי נראה כמו לא שנים. ממליצה בחום לכולן!"
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">👩</div>
+            <div>
+              <div class="testimonial-card__name">מיכל כ.</div>
+              <div class="testimonial-card__label">לקוחה קבועה • ראשון לציון</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            "עשיתי הסרת שיער בלייזר לומנריום ולא האמנתי שזה יכול להיות כל כך נוח!
+            טל מקצועית, סבלנית ותמיד עם חיוך. הקליניקה בביצרון פשוט מקסימה."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">🌸</div>
+            <div>
+              <div class="testimonial-card__name">שיר ל.</div>
+              <div class="testimonial-card__label">לקוחה • אשדוד</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            "טל נתנה לי את הביטחון שחסר לי שנים! טיפלה לי בסימני מתיחה
+            והתוצאות מדהימות. מקצועית, אמינה ואישית — מה שצריך."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">💫</div>
+            <div>
+              <div class="testimonial-card__name">נועה מ.</div>
+              <div class="testimonial-card__label">לקוחה • גדרה</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="section-pad-sm bg-dark stats-section">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center;">
+        <div class="reveal reveal-delay-1">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--gold);" data-count="500">0</div>
+          <div style="color:rgba(255,255,255,.7);font-size:.9rem;margin-top:4px;">לקוחות מרוצות</div>
+        </div>
+        <div class="reveal reveal-delay-2">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--gold);" data-count="9">0</div>
+          <div style="color:rgba(255,255,255,.7);font-size:.9rem;margin-top:4px;">שנות ניסיון</div>
+        </div>
+        <div class="reveal reveal-delay-3">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--gold);" data-count="15">0</div>
+          <div style="color:rgba(255,255,255,.7);font-size:.9rem;margin-top:4px;">סוגי טיפולים</div>
+        </div>
+        <div class="reveal reveal-delay-4">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--gold);" data-count="100">0</div>
+          <div style="color:rgba(255,255,255,.7);font-size:.9rem;margin-top:4px;">% שביעות רצון</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING CTA ===== -->
+  <section class="booking-cta">
+    <div class="container">
+      <div class="booking-cta__content reveal">
+        <h2>מוכנה להתחיל את המסע שלך?</h2>
+        <p>הזמיני תור עוד היום ותתחילי לאהוב את העור שלך מחדש</p>
+        <a href="contact.html#booking" class="btn btn-outline btn-lg">
+          הזמיני תור עכשיו ✨
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <!-- Brand -->
+        <div>
+          <span class="footer__logo-main">TBB Cosmetic</span>
+          <p class="footer__tagline">"יופי שמגיע מבפנים"</p>
+          <p style="font-size:.88rem;color:rgba(255,255,255,.5);line-height:1.7;">
+            קליניקה לטיפולי פנים וגוף מתקדמים.<br />
+            מושב ביצרון — אווירה ביתית, תוצאות מקצועיות.
+          </p>
+          <div class="footer__social">
+            <a href="#" title="Instagram" aria-label="Instagram">📸</a>
+            <a href="#" title="Facebook" aria-label="Facebook">👍</a>
+            <a href="https://wa.me/9720524584199" title="WhatsApp" aria-label="WhatsApp">💬</a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div>
+          <h4 class="footer__col-title">ניווט מהיר</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">בית</a></li>
+            <li><a href="services.html">שירותים</a></li>
+            <li><a href="gallery.html">גלריה</a></li>
+            <li><a href="shop.html">חנות</a></li>
+            <li><a href="blog.html">בלוג</a></li>
+            <li><a href="about.html">עליי</a></li>
+            <li><a href="contact.html">צור קשר</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="footer__col-title">שירותים</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#facial">טיפולי פנים</a></li>
+            <li><a href="services.html#laser">הסרת שיער</a></li>
+            <li><a href="services.html#anti-aging">אנטי אייג'ינג</a></li>
+            <li><a href="services.html#tan">שיזוף</a></li>
+            <li><a href="services.html#tattoo">הסרת קעקועים</a></li>
+            <li><a href="services.html#brows">שיקום גבות</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <h4 class="footer__col-title">צרי קשר</h4>
+          <div class="footer__contact-item">
+            <span class="icon">👩‍💼</span>
+            <span>טל בלום</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">📍</span>
+            <span>מושב ביצרון</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">📞</span>
+            <a href="tel:0524584199" style="color:var(--gold);">052-458-4199</a>
+          </div>
+          <div class="footer__contact-item">
+            <span class="icon">📱</span>
+            <a href="https://wa.me/9720524584199" style="color:#25d366;">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 TBB Cosmetic. כל הזכויות שמורות.</span>
+        <span>עוצב באהבה ✨</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING ELEMENTS ===== -->
+  <a href="https://wa.me/9720524584199" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <button class="back-to-top" aria-label="חזרה לראש הדף">↑</button>
+
+  <!-- Snipcart -->
+  <div hidden id="snipcart" data-api-key="YOUR_PUBLIC_API_KEY"></div>
+  <script async src="https://cdn.snipcart.com/themes/v3.3.2/default/snipcart.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

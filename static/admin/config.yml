@@ -1,0 +1,181 @@
+# ============================================================
+# Decap CMS Configuration — TBB Cosmetic
+# ============================================================
+
+backend:
+  name: git-gateway
+  branch: main
+
+# When using Netlify Identity — set site_url to your Netlify URL
+# site_url: https://your-site.netlify.app
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+locale: he
+
+# ============================================================
+# Collections
+# ============================================================
+collections:
+
+  # ----------------------------------------------------------
+  # PRODUCTS
+  # ----------------------------------------------------------
+  - name: "products"
+    label: "מוצרים"
+    label_singular: "מוצר"
+    folder: "_products"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "שם המוצר", name: "name", widget: "string" }
+      - { label: "מחיר (₪)", name: "price", widget: "number", value_type: "float" }
+      - label: "תמונה"
+        name: "image"
+        widget: "image"
+        required: false
+      - { label: "תיאור קצר", name: "short_description", widget: "string" }
+      - { label: "תיאור מלא", name: "description", widget: "markdown" }
+      - label: "קטגוריה"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "סרומים", value: "serums" }
+          - { label: "קרמי לחות", value: "moisturizers" }
+          - { label: "ניקוי", value: "cleansers" }
+          - { label: "מסכות", value: "masks" }
+          - { label: "לאחר לייזר", value: "post-laser" }
+          - { label: "ערכות", value: "kits" }
+      - { label: "מחיר מקורי (למחיקה)", name: "original_price", widget: "number", required: false }
+      - { label: "בולט (הכי נמכר וכד')", name: "badge", widget: "string", required: false }
+      - { label: "פעיל", name: "active", widget: "boolean", default: true }
+      - { label: "סידור (מספר)", name: "order", widget: "number", default: 0 }
+
+  # ----------------------------------------------------------
+  # BLOG POSTS
+  # ----------------------------------------------------------
+  - name: "blog"
+    label: "בלוג"
+    label_singular: "פוסט"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "כותרת", name: "title", widget: "string" }
+      - { label: "תאריך פרסום", name: "date", widget: "datetime", format: "DD-MM-YYYY" }
+      - label: "תמונה ראשית"
+        name: "image"
+        widget: "image"
+        required: false
+      - label: "קטגוריה"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "טיפוח", value: "skincare" }
+          - { label: "לייזר", value: "laser" }
+          - { label: "שיזוף", value: "tan" }
+          - { label: "טכנולוגיה", value: "technology" }
+          - { label: "טיפים", value: "tips" }
+      - { label: "תקציר", name: "excerpt", widget: "text" }
+      - { label: "תוכן", name: "body", widget: "markdown" }
+      - { label: "פורסם", name: "published", widget: "boolean", default: true }
+      - { label: "תגיות", name: "tags", widget: "list", required: false }
+
+  # ----------------------------------------------------------
+  # GALLERY IMAGES
+  # ----------------------------------------------------------
+  - name: "gallery"
+    label: "גלריה"
+    label_singular: "זוג תמונות"
+    folder: "_gallery"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "כותרת", name: "title", widget: "string" }
+      - label: "תמונה לפני"
+        name: "before_image"
+        widget: "image"
+      - label: "תמונה אחרי"
+        name: "after_image"
+        widget: "image"
+      - label: "קטגוריה"
+        name: "category"
+        widget: "select"
+        options:
+          - { label: "הכל", value: "all" }
+          - { label: "פנים", value: "face" }
+          - { label: "גוף", value: "body" }
+          - { label: "לייזר", value: "laser" }
+          - { label: "שיזוף", value: "tan" }
+      - { label: "תיאור הטיפול", name: "treatment", widget: "string" }
+      - { label: "פורסם", name: "published", widget: "boolean", default: true }
+      - { label: "סידור", name: "order", widget: "number", default: 0 }
+
+  # ----------------------------------------------------------
+  # SERVICES
+  # ----------------------------------------------------------
+  - name: "services"
+    label: "שירותים"
+    label_singular: "שירות"
+    folder: "_services"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "שם השירות", name: "name", widget: "string" }
+      - label: "אייקון אמוג'י"
+        name: "icon"
+        widget: "string"
+        hint: "למשל: 🌿 ✨ 🌟"
+      - label: "תמונה"
+        name: "image"
+        widget: "image"
+        required: false
+      - { label: "תיאור קצר", name: "short_description", widget: "string" }
+      - { label: "תיאור מלא", name: "description", widget: "markdown" }
+      - label: "מה כלול"
+        name: "includes"
+        widget: "list"
+        field: { label: "פריט", name: "item", widget: "string" }
+      - { label: "מחיר (טקסט חופשי)", name: "price", widget: "string", hint: "למשל: החל מ-₪350" }
+      - { label: "קישור עוגן (anchor)", name: "anchor", widget: "string", hint: "למשל: facial" }
+      - { label: "פעיל", name: "active", widget: "boolean", default: true }
+      - { label: "סידור", name: "order", widget: "number", default: 0 }
+
+  # ----------------------------------------------------------
+  # PROMOTIONS
+  # ----------------------------------------------------------
+  - name: "promotions"
+    label: "מבצעים"
+    label_singular: "מבצע"
+    folder: "_promotions"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "כותרת המבצע", name: "title", widget: "string" }
+      - { label: "תיאור", name: "description", widget: "text" }
+      - { label: "אחוז הנחה", name: "discount", widget: "number", required: false }
+      - { label: "מחיר אחרי הנחה", name: "discounted_price", widget: "string", required: false }
+      - label: "תאריך תפוגה"
+        name: "expiry_date"
+        widget: "datetime"
+        format: "DD-MM-YYYY"
+        required: false
+      - label: "תמונה"
+        name: "image"
+        widget: "image"
+        required: false
+      - label: "שירות רלוונטי"
+        name: "service"
+        widget: "select"
+        required: false
+        options:
+          - { label: "טיפולי פנים", value: "facial" }
+          - { label: "הסרת שיער", value: "laser" }
+          - { label: "אנטי אייג'ינג", value: "anti-aging" }
+          - { label: "שיזוף", value: "tan" }
+          - { label: "הסרת קעקועים", value: "tattoo" }
+          - { label: "שיקום גבות", value: "brows" }
+          - { label: "כללי", value: "general" }
+      - { label: "פעיל", name: "active", widget: "boolean", default: true }
+      - { label: "קוד קופון", name: "coupon_code", widget: "string", required: false }
