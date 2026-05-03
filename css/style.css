@@ -1700,3 +1700,78 @@ textarea.form-control { resize: vertical; min-height: 120px; }
   .btn-lg { padding: 15px 32px; font-size: 1rem; }
   .contact-form { padding: 24px 16px; }
 }
+
+/* ==========================================================
+   REAL IMAGE HANDLING
+   ========================================================== */
+
+/* Ensure containers clip overflowing images */
+.service-card__img,
+.blog-card__img,
+.product-card__img {
+  overflow: hidden;
+}
+
+/* Fill every image container edge-to-edge */
+.hero__img-wrap img,
+.service-card__img img,
+.service-section__img img,
+.blog-card__img img,
+.product-card__img img,
+.about-photo img,
+.ba-img-wrap img,
+.gallery-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Subtle zoom on card hover */
+.service-card__img img,
+.blog-card__img img,
+.product-card__img img {
+  transition: transform .5s ease;
+}
+.service-card:hover .service-card__img img,
+.blog-card:hover    .blog-card__img img,
+.product-card:hover .product-card__img img {
+  transform: scale(1.06);
+}
+
+/* "Before" image — desaturated so the after pops */
+.ba-img--before {
+  filter: grayscale(60%) contrast(1.05) brightness(0.85);
+}
+
+/* Wrapper for each image slot in a before/after pair */
+.ba-img-wrap,
+.gallery-img-wrap {
+  overflow: hidden;
+  position: relative;
+  display: block;
+}
+
+/* Page-hero background image layer (shop page) */
+.page-hero__bg-img {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+}
+.page-hero__bg-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.page-hero__bg-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(26,26,26,.80) 0%, rgba(26,26,26,.60) 100%);
+}
+.page-hero.has-bg-img .page-hero__content {
+  position: relative;
+  z-index: 1;
+}
