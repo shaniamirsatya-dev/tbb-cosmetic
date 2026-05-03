@@ -25,6 +25,7 @@
   --radius-lg:  24px;
   --transition: .3s cubic-bezier(.4,0,.2,1);
   --navbar-h:   80px;
+  --banner-h:   36px;
 }
 
 /* ---------- Reset & Base ---------- */
@@ -167,9 +168,42 @@ p  { font-size: 1rem; color: var(--gray); }
 /* ==========================================================
    NAVBAR
    ========================================================== */
-.navbar {
+.demo-banner {
   position: fixed;
   top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1100;
+  height: var(--banner-h);
+  background: var(--gold);
+  color: var(--dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  font-size: .8rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.demo-banner__close {
+  position: absolute;
+  left: 16px;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  line-height: 1;
+  color: var(--dark);
+  opacity: .7;
+  transition: opacity var(--transition);
+}
+.demo-banner__close:hover { opacity: 1; }
+html.demo-dismissed .demo-banner { display: none; }
+html.demo-dismissed .navbar { top: 0; }
+html.demo-dismissed body { padding-top: 0; }
+
+.navbar {
+  position: fixed;
+  top: var(--banner-h);
   right: 0;
   left: 0;
   z-index: 1000;
